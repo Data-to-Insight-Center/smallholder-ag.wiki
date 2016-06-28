@@ -11,7 +11,7 @@ TextIt service has two modules:
 
 TextIt data collector and data ingestor functionality;
 
-* TextIt ingestor script runs at a pre-defined interval(weekly/daily)
+* TextIt ingestor script runs at a pre-defined interval(weekly/daily). Please refer to https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/README.md for deployment guide. 
 * Each time when the script runs, data collector retrieves textit data from the Textit API(https://textit.in/api/v1) and save in the file system in the hierarchy as shown in the picture below
 * Once all the data is saved in the file system, data is inserted to MongoDB. 
 
