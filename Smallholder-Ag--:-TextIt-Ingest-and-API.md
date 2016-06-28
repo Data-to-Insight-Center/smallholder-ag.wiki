@@ -5,9 +5,7 @@ TextIt service has two modules:
 * **TextIt data ingestor** : Query the TextIt API and preserve TextIt data.
 * **TextIt backend API** : Expose data saved in MongoDB to the Frontend services
 
-
-
- 
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/textit_components.png" width="60%" height="60%" />
 
 ### TextIt data ingestor
 
@@ -21,7 +19,9 @@ First the raw data is saved in a MondoDB instance dedicated for the raw data. Si
 
 Next, the raw data is split to extract the flow, contact and run objects from the flow data, and saved in the main Mongo Instance (running on port 27017). This is the main mongo instance which the TextIt-Ingest API queries on. In addition to the flow, contact and run data, it also saves the status of data retrieval from the TextIt API. This status information can be used by the Dashboard to show server status. 
  
-
-
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/data_ingest.png" width="80%" height="80%" />
 
 ### MongoDB database schema
+
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/ER%20diagram.png" width="60%" height="60%" />
+
