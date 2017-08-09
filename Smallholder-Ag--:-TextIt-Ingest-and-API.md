@@ -60,33 +60,33 @@ For this analysis need to consider the followings;
 * Need to know the unique labels and should make sure than labels have unique questions. 
 * Need to ignore the test flows for the analysis. 
 * Need to know exactly when and what time the runs are released to the farmers. For Zambia we know its Monday at 11am(GMT)
-* Should ignore the responses comes after 1 week time???
+* Should ignore the responses comes after 1 week time.
 * Need to distinguish the non-responded vs. unasked questions. As in the example [] would be non-responded questions and ‘-‘ would be unasked questions.
 
 ### Auto populate additional flow and contact metadata
 
-Script that can add additional metadata to flows and contacts.  This scripts pulls information from Split database and add the additional values to flows and contacts in the Split database itself. 
+Script that can add additional metadata to flows and contacts. This scripts pulls information from Split database and add the additional values to flows and contacts in the Split database itself. 
 
 Following image contained the metadata added to flows and contacts;
 
 
-<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/metadata.png" width="40%" height="40%" />
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/metadata.png" width="70%" height="70%" />
 
 
 
 
-Last Responded Date in Contacts metadata is used to display the non-responsive contacts in the Web User Interface(UI).
+"Last Responded Date" in contacts metadata is used to display the non-responsive contacts in the web user interface(UI).
 
 
-### Export Flow metadata from Excel Spreadsheet
+### Export flow metadata from excel spreadsheet
 
 A script has been created to extract flow metadata from an Excel sheet and update the additional metadata in the Split database.
 
-### Improvement to Backend REST API
+### Improvement to backend REST API
 
 Recently many features are added to the backend such as, the integrated database, additional metadata in flows and contacts, etc. In order to move the data generated with these new functions, created new API functionalities in the Backend REST API. Also improved some of the previous methods to provide the additional metadata added in the backend. 
 
-### Maintenance and Monitoring
+### Maintenance and monitoring
 
 * MongoDB databases in test and production environments are populated with all the historical TextIt data. 
 
