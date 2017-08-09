@@ -23,15 +23,16 @@ Next, the raw data is split to extract the flow, contact and run objects from th
 
 ### Current Smallholder-ag Database Design
 
-Currently available databases:
+Currently we have 3 databases:
 * Raw database: for Zambia and Kenya
 * Split database: for Zambia and Kenya
+* Integrated database: for Zambia and Kenya
 
 Split database has 3 main collections, flows, runs and contacts.
 
 The new database would be the “Integrated” database that would consist of data analyzed and integrated from the split database. Below image shows the design of the current database.
-
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/db_design.png" width="80%" height="80%" />
+
 
 
 Currently we are clear on one requirement;
@@ -48,7 +49,7 @@ For the first requirement we can create the collection, ‘contact_responses’,
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema.png" width="40%" height="40%" />
 
 
-<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema_example.png" width="65%" height="65%" />
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema_example.png" width="75%" height="75%" />
 
 
 For this analysis we need to consider the followings;
