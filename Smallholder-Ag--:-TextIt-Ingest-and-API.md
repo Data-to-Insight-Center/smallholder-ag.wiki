@@ -51,6 +51,7 @@ For the first requirement we can create the collection, ‘contact_responses’,
 
 
 
+
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema_example.png" width="75%" height="75%" />
 
 
