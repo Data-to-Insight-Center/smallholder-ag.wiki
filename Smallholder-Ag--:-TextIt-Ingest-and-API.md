@@ -23,7 +23,7 @@ Next, the raw data is split to extract the flow, contact and run objects from th
 
 ### Current Smallholder-ag Database Design
 
-Currently we have 3 databases:
+Currently the system has 3 databases:
 * Raw database: for Zambia and Kenya
 * Split database: for Zambia and Kenya
 * Integrated database: for Zambia and Kenya
@@ -43,9 +43,9 @@ Below image shows the structure of the data needed.
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/question_responses.png" width="80%" height="80%" />
 
 
-For each requirement, or for a combination of requirements, we can create a collection in the ‘Integrated’ database. 
+For each requirement, or for a combination of requirements, create a collection in the ‘Integrated’ database. 
 
-For the first requirement we can create the collection, ‘contact_responses’, in the ‘Integrated’ database. The schema of this collection would be as follows;
+For the first requirement create the collection, ‘contact_responses’, in the ‘Integrated’ database. The schema of this collection would be as follows;
 
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema.png" width="40%" height="40%" />
 
@@ -56,7 +56,7 @@ For the first requirement we can create the collection, ‘contact_responses’,
 
 
 
-For this analysis we need to consider the followings;
+For this analysis need to consider the followings;
 * Need to know the unique labels and should make sure than labels have unique questions. 
 * Need to ignore the test flows for the analysis. 
 * Need to know exactly when and what time the runs are released to the farmers. For Zambia we know its Monday at 11am(GMT)
@@ -65,7 +65,7 @@ For this analysis we need to consider the followings;
 
 ### Auto populate additional flow and contact metadata
 
-I have created a script that can add additional metadata to flows and contacts.  This scripts pulls information from Split database and add the additional values to flows and contacts in the Split database itself. 
+Script that can add additional metadata to flows and contacts.  This scripts pulls information from Split database and add the additional values to flows and contacts in the Split database itself. 
 
 Following image contained the metadata added to flows and contacts;
 
@@ -75,24 +75,24 @@ Following image contained the metadata added to flows and contacts;
 
 
 
-Last Responded Date in Contacts metadata is used to display the non-responsive contacts in the Web UI.
+Last Responded Date in Contacts metadata is used to display the non-responsive contacts in the Web User Interface(UI).
 
 
 ### Export Flow metadata from Excel Spreadsheet
 
-* A script has been created to extract flow metadata from an Excel sheet and update the additional metadata in the Split database.
+A script has been created to extract flow metadata from an Excel sheet and update the additional metadata in the Split database.
 
 ### Improvement to Backend REST API
 
-Recently many features are added to the backend such as, the Processed database, additional metadata in flows and contacts, etc. In order to move the data generated with these new functions, we created new API functionalities in the Backend REST API. We have also improved some of the previous methods to provide the additional metadata added in the backend. 
+Recently many features are added to the backend such as, the integrated database, additional metadata in flows and contacts, etc. In order to move the data generated with these new functions, created new API functionalities in the Backend REST API. Also improved some of the previous methods to provide the additional metadata added in the backend. 
 
 ### Maintenance and Monitoring
 
 * MongoDB databases in test and production environments are populated with all the historical TextIt data. 
 
-* SOIC is monitoring the test and production servers and the tomcat instances deployed in the two environments. If they encounter any issues with the servers or the tomcat instances, an automated notification is sent to developers. 
+* SOIC is monitoring the test and production servers and the tomcat instances deployed in the two environments. If they encounter any issues with the servers or the tomcat instances, an automated notification is sent to admin. 
 
-* We have deployed a script in test and production environments to check whether MongoDB instance are up and running. It checks the status daily and if there is any issue with the database, the script sends an automatic notification to developer. 
+* Deployed a script in test and production environments to check whether MongoDB instance are up and running. It checks the status daily and if there is any issue with the database, the script sends an automatic notification to admin. 
 
 
 ### MongoDB database schema
