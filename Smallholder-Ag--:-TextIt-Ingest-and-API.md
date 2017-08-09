@@ -47,12 +47,12 @@ For each requirement, or for a combination of requirements, create a collection 
 
 For the first requirement create the collection, ‘contact_responses’, in the ‘Integrated’ database. The schema of this collection would be as follows;
 
-<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema.png" width="40%" height="40%" />
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema.png" width="50%" height="50%" />
 
 
 
 
-<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema_example.png" width="75%" height="75%" />
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema_example.png" width="80%" height="80%" />
 
 
 
@@ -70,7 +70,7 @@ Script that can add additional metadata to flows and contacts. This scripts pull
 Following image contained the metadata added to flows and contacts;
 
 
-<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/metadata.png" width="70%" height="70%" />
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/metadata.png" width="80%" height="80%" />
 
 
 
