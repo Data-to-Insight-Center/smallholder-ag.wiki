@@ -21,6 +21,41 @@ Next, the raw data is split to extract the flow, contact and run objects from th
  
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/data_ingest.png" width="90%" height="90%" />
 
+### Current Smallholder-ag Database Design
+
+Currently available databases:
+* Raw database: for Zambia and Kenya
+* Split database: for Zambia and Kenya
+
+Split database has 3 main collections, flows, runs and contacts.
+
+The new database would be the “Integrated” database that would consist of data analyzed and integrated from the split database. Below image shows the design of the current database.
+
+
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/db_design.png" width="80%" height="80%" />
+
+
+Currently we are clear on one requirement;
+* Need to have responses received by the farmers analyzed across the flows for a given period of time. 
+Below image shows the structure of the data needed.
+
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/question_responses.png" width="80%" height="80%" />
+
+For each requirement, or for a combination of requirements, we can create a collection in the ‘Integrated’ database. 
+
+For the first requirement we can create the collection, ‘contact_responses’, in the ‘Integrated’ database. The schema of this collection would be as follows;
+
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema.png" width="50%" height="50%" />
+
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema_example.png" width="50%" height="50%" />
+
+For this analysis we need to consider the followings;
+* Need to know the unique labels and should make sure than labels have unique questions. 
+* Need to ignore the test flows for the analysis. 
+* Need to know exactly when and what time the runs are released to the farmers. For Zambia we know its Monday at 11am(GMT)
+* Should ignore the responses comes after 1 week time???
+* Need to distinguish the non-responded vs. unasked questions. As in the example [] would be non-responded questions and ‘-‘ would be unasked questions. 
+
 ### MongoDB database schema
 
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/ER%20diagram.png" width="80%" height="80%" />
