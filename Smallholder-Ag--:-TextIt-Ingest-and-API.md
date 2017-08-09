@@ -31,6 +31,7 @@ Currently we have 3 databases:
 Split database has 3 main collections, flows, runs and contacts.
 
 The new database would be the “Integrated” database that would consist of data analyzed and integrated from the split database. Below image shows the design of the current database.
+
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/db_design.png" width="80%" height="80%" />
 
 
@@ -47,6 +48,7 @@ For each requirement, or for a combination of requirements, we can create a coll
 For the first requirement we can create the collection, ‘contact_responses’, in the ‘Integrated’ database. The schema of this collection would be as follows;
 
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema.png" width="40%" height="40%" />
+
 
 
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema_example.png" width="75%" height="75%" />
