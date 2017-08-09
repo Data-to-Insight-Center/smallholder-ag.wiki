@@ -55,6 +55,7 @@ For the first requirement we can create the collection, ‘contact_responses’,
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/schema_example.png" width="75%" height="75%" />
 
 
+
 For this analysis we need to consider the followings;
 * Need to know the unique labels and should make sure than labels have unique questions. 
 * Need to ignore the test flows for the analysis. 
