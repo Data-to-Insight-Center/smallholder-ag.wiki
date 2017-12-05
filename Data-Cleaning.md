@@ -27,3 +27,20 @@ Once you move to the data-cleaning/scripts directory run these commands one by o
  
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/config.png"/>
 
+Above is the screenshot of config file. Go to that file and give the exact file name which you are going to do the merge or data cleaning under the given attributes(file_merge_variables, input_excel_file_name)
+
+
+### Steps to follow.
+
+Copy the input files into the "data-files" directory. (Ex: Zambia.2016-2017.Growing.rain.storage.maize-buying.xlsx)
+
+Double check the config file.
+
+Go to scripts folder and run merge-variables.py script (python merge-variables.py). It will create merged excel file in the output folder and copy the same file into data-files directory.
+
+Run data-cleaning.py script (python data-cleaning.py). It will create cleaned excel file into the output folder.
+
+Run diff.py script (python diff.py). It will create compared excel file into the output folder. This file tells which are the values got changed when data cleaning processed.
+
+Use the data cleaning output file for the further analysis.
+
