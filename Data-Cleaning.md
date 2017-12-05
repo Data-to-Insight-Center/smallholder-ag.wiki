@@ -1,22 +1,29 @@
-Data Cleaning
+# Data Cleaning
 
-In smallholder-ag project we have created scripts to do the data cleaning and review data. Below is the folder structure of data cleaning scripts.
+Data cleaning module is doing data variable merging, data cleaning and data comparison for a given data. There are scripts they support these operations. Below is the folder structure of data cleaning scripts.
 
-data-cleaning
-	- scripts
-		- config
-			- config.py
-		- merge-variables.py
-		- data-cleaning.py
-		- diff.py
-	- data-files
-		- Zambia.2016-2017.Growing.rain.storage.maize-buying.xlsx
-		- Zambia.2016-2017.Growing Season.Full.xlsx
-		- output
-			- Zambia.2016-2017.Growing.rain.storage.maize-buying.merged.xlsx
-- Zambia.2016-2017.Growing.rain.storage.maize-buying.cleaned.xlsx
-- Zambia.2016-2017.Growing.rain.storage.maize-buying.diff.xlsx
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/folder-structure.png"/>
 
-In the scripts folder, there were python scripts that will do the merging, cleaning and reviewing once you ran the scripts. It will create separate excel files inside of the output folder based on the script which you have ran. “data-files” folder contain the excel files which actually need to clean and merge.
+You have to install below python libraries one by one before run the script using pip command in your command prompt.
+
+* sudo pip install pandas
+* sudo pip install xlsxwriter
+* sudo pip install xlrd
+* sudo pip install inflect
+
+In the scripts folder, there were python scripts that will do the merging, cleaning and reviewing/comparing once you ran the scripts. It will create separate excel files inside of the output folder based on the script which you have ran. “data-files” folder contain the input of excel files which actually need to clean and merge.
+
+Normally the order of running scripts would be merging(merge-variables.py), cleaning(data-cleaning.py) and reviewing(diff.py). If you don't want to merge some specific variables from one pager data csv file, then you can start data cleaning directly. Before you run the script always check the config script parameter values and change it if needed. 
 
 Place the excel file which you need to clean into the “data-files” folder and go to the config.py and double check the values of attributes and run the script.
+
+Once you move to the data-cleaning/scripts directory run these commands one by one to perform the every operations in order. If its a large file it takes some time to perform operation to get complete. Once the first operation completes run the next command likewise do the rest.
+
+* python merge-variables.py
+* python data-cleaning.py
+* python diff.py
+
+### Modify config file parameters if needed.
+ 
+<img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/config.png"/>
+
