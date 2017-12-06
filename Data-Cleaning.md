@@ -1,5 +1,3 @@
-# Data Cleaning
-
 Data cleaning module performs data variable merging, data cleaning and data comparison for a given data. There are scripts to support these operations. Below is the folder structure of data cleaning module.
 
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/folder-structure.png"/>
