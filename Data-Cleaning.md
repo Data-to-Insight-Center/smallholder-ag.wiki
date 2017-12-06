@@ -1,33 +1,36 @@
 # Data Cleaning
 
-Data cleaning module is doing data variable merging, data cleaning and data comparison for a given data. There are scripts they support these operations. Below is the folder structure of data cleaning scripts.
+Data cleaning module performs data variable merging, data cleaning and data comparison for a given data. There are scripts to support these operations. Below is the folder structure of data cleaning module.
 
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/folder-structure.png"/>
 
-You have to install below python libraries one by one before run the script using pip command in your command prompt.
+Before running the script, you need to install the below python libraries one by one using pip command in your command prompt.
 
-* sudo pip install pandas
-* sudo pip install xlsxwriter
-* sudo pip install xlrd
-* sudo pip install inflect
+* **_sudo pip install pandas_**
+* **_sudo pip install xlsxwriter_**
+* **_sudo pip install xlrd_**
+* **_sudo pip install inflect_**
 
-In the scripts folder, there were python scripts that will do the merging, cleaning and reviewing/comparing once you ran the scripts. It will create separate excel files inside of the output folder based on the script which you have ran. “data-files” folder contain the input of excel files which actually need to clean and merge.
+### Description
+Data cleaning folder has two sub folders, 'scripts' and 'data files'. There are python scripts within the 'scripts' subfolder that perform the functions like merge, clean and compare. 'data-files' subfolder contains the input of excel files which actually need to be merged and cleaned. When you download, you will see 'data-files' subfolder with a dummy input file. You need to move your excel files into the 'data-files' folder and replace the dummy file to perform the functions.
+ 
+The general order of running scripts would be merging(merge-variables.py), cleaning(data-cleaning.py) and comparing(diff.py). If you already have the merged file or you don't want to merge some specific variables from one pager data csv file, then you can do the data cleaning directly. Before you run the script, always check the config script parameter values and change it accordingly _(see modify config parameters below)_. 
 
-Normally the order of running scripts would be merging(merge-variables.py), cleaning(data-cleaning.py) and reviewing(diff.py). If you don't want to merge some specific variables from one pager data csv file, then you can start data cleaning directly. Before you run the script always check the config script parameter values and change it if needed. 
+Type the below commands in your command prompt to run the scripts.
+* **_python merge-variables.py_**
+* **_python data-cleaning.py_**
+* **_python diff.py_**
 
-Place the excel file which you need to clean into the “data-files” folder and go to the config.py and double check the values of attributes and run the script.
+When you run the python scripts one by one, it will create separate excel files inside of the output folder based on the script which you have run. If its a large file it takes some time to perform operation to get complete.
 
-Once you move to the data-cleaning/scripts directory run these commands one by one to perform the every operations in order. If its a large file it takes some time to perform operation to get complete. Once the first operation completes run the next command likewise do the rest.
-
-* python merge-variables.py
-* python data-cleaning.py
-* python diff.py
 
 ### Modify config file parameters if needed.
  
 <img src="https://github.com/Data-to-Insight-Center/smallholder-ag/blob/master/textit/docs/config.png"/>
 
-Above is the screenshot of config file. Go to that file and give the exact file name which you are going to do the merge or data cleaning under the given attributes(file_merge_variables, input_excel_file_name)
+Above is a screenshot of config file. If you are running the python scripts in order (merge-variables.py, data-cleaning.py and diff.py), specify the exact file name to which you are going to perform the functions in the config parameters, 'file_merge_variables' and 'input_excel_file_name'. For example, if your input file name is Zambia.2016-2017.Growing.rain.storage.maize-buying.xlsx, your 'file_merge_variables' should specify Zambia.2016-2017.Growing.rain.storage.maize-buying while your 'input_excel_file_name' should specify Zambia.2016-2017.Growing.rain.storage.maize-buying.merged _(see the screenshot above)_. 
+
+In case, if you already have the merged file, then you do not need to change 'file_merge_variables'. You can specify your file name only in 'input_excel_file_name' to run the scripts. 
 
 
 ### Steps to follow.
